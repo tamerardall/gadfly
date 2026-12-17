@@ -11,15 +11,21 @@
     {
       "name": "gadfly",
       "source": "./",
-      "description": "Finds the objections readers are likely to raise against a draft, before you publish it. Research agent plus five parallel personas, one ranked report with a fix per objection",
+      "description": "Red-team a draft or a technical project idea before you publish or build it: a research agent plus parallel reviewer personas return a ranked list of likely objections, each with a fix",
       "version": "0.2.0",
       "author": {
         "name": "Tamer Ardal"
       },
+      "license": "MIT",
       "keywords": [
         "writing",
         "red-team",
-        "review"
+        "review",
+        "blog",
+        "linkedin",
+        "objections",
+        "architecture",
+        "security"
       ],
       "category": "productivity"
     }
